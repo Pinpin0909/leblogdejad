@@ -1,0 +1,28 @@
+{
+  "name": "repo",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pinpin0909/leblogdejad.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Pinpin0909/leblogdejad/issues"
+  },
+  "homepage": "https://github.com/Pinpin0909/leblogdejad#readme",
+  "dependencies": {
+    "@netlify/database": "^2.0.6",
+    "drizzle-orm": "^1.0.0-beta.22",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^7.1.1",
+    "drizzle-kit": "^1.0.0-beta.22"
+  },
+  "private": true
+}
